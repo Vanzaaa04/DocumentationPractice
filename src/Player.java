@@ -16,6 +16,8 @@ public class Player {
     /** Skor saat ini yang dimiliki oleh pemain. */
     private int score;
 
+    private int lives; // <-- FITUR BARU: Menambah variabel nyawa
+
     /**
      * Constructor untuk membuat objek Player baru.
      * Skor awal pemain akan otomatis diatur ke 0.
@@ -25,6 +27,7 @@ public class Player {
     public Player(String name) {
         this.name = name;
         this.score = 0;
+        this.lives = 3; // <-- FITUR BARU: Inisialisasi nyawa
     }
 
     // --- Getter dan Setter ---
@@ -34,27 +37,21 @@ public class Player {
      *
      * @return String nama pemain.
      */
-    public String getName() {
-        return this.name;
-    }
+    public String getName() { return this.name; }
 
     /**
      * Mengambil (get) skor pemain saat ini.
      *
      * @return integer skor pemain.
      */
-    public int getScore() {
-        return this.score;
-    }
+    public int getScore() { return this.score; }
 
     /**
      * Mengatur (set) skor pemain ke nilai yang baru.
      *
      * @param score Nilai skor baru yang akan disimpan.
      */
-    public void setScore(int score) {
-        this.score = score;
-    }
+    public void setScore(int score) { this.score = score; }
 
 
 
@@ -67,7 +64,7 @@ public class Player {
         System.out.println("--- Info Pemain ---");
         System.out.println("Nama : " + this.name);
         System.out.println("Skor : " + this.score);
-        System.out.println("thankns to ariel");
+        System.out.println("Nyawa: " + this.lives); // <-- FITUR BARU: Menampilkan nyawa
         System.out.println("-------------------");
     }
 }

@@ -3,7 +3,7 @@
  * Kelas ini bertanggung jawab untuk memproses skor pemain dan
  * bertindak sebagai titik masuk (entry point) aplikasi.
  *
- * @author (Ariel Ardiansyah)
+ * @author Ariel Ardiansyah
  * @version 1.1 (Menunjukkan versi setelah refactoring)
  */
 public class Game {
@@ -51,12 +51,14 @@ public class Game {
      * @param args Argumen baris perintah (command-line arguments), tidak digunakan.
      */
     public static void main(String[] args) {
-        Player player1 = new Player("Budi");
+        Player player1 = new Player("Ariel");
         Game game = new Game();
 
         game.calculateScore(player1);
 
         // HASIL #2 (Inline Variable): Variabel 'skorUntukDitampilkan' dihilangkan.
-        System.out.println("Skor akhir yang tercatat: " + player1.getScore());
+        // System.out.println("Skor akhir yang tercatat: " + player1.getScore()); // Baris lama
+
+        player1.displayInfo(); // <-- FITUR BARU: Memanggil displayInfo agar nyawa terlihat
     }
 }
