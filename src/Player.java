@@ -67,6 +67,7 @@ public class Player {
         System.out.println("--- Info Pemain ---");
         System.out.println("Nama : " + this.name);
         System.out.println("Skor : " + this.score);
+        System.out.println("thankns to ariel");
         System.out.println("-------------------");
     }
 }
