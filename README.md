@@ -1,7 +1,7 @@
 ## 🧑‍💻 Pembuat
 
 * **Nama:** Ariel Ardiansyah
-* **NIM:** (Isi NIM Anda di sini)
+* **NIM:** 202410370110434
 
 
 ## 📁 Struktur File
